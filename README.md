@@ -1,4 +1,4 @@
-# HIMA Connect — Website Pendaftaran Anggota
+# HIMA Connect
 
 ## Nama proyek
 HIMA Connect 
