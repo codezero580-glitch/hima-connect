@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Website pendaftaran anggota baru organisasi mahasiswa."
+    />
+    <title>HIMA Connect — Pendaftaran Anggota</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="#home"
+        ><span class="logo-mark"
+          ><span class="material-symbols-rounded">hub</span></span
+        >HIMA<span>CONNECT</span></a
+      >
+      <nav>
+        <a href="#tentang">Tentang</a><a href="#kegiatan">Kegiatan</a
+        ><a href="#daftar" class="nav-cta">Gabung sekarang <span>↗</span></a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">
+        <span class="material-symbols-rounded">menu</span>
+      </button>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow"><span></span> OPEN RECRUITMENT · 2026</p>
+          <h1>Temukan ruangmu.<br /><em>Tumbuh bersama.</em></h1>
+          <p class="hero-copy">
+            Bukan sekadar organisasi. Ini tempat untuk bertukar ide, membangun
+            kemampuan, dan menciptakan dampak bersama mahasiswa.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#daftar"
+              >Daftar menjadi anggota <span>↗</span></a
+            ><a class="text-link" href="#tentang"
+              >Kenali organisasi <span>↓</span></a
+            >
+          </div>
+          <div class="hero-meta">
+            <div><b>01</b><span>Kolaborasi</span></div>
+            <div><b>02</b><span>Eksplorasi</span></div>
+            <div><b>03</b><span>Kontribusi</span></div>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1200&q=85"
+            alt="Mahasiswa berdiskusi dan berkolaborasi"
+          />
+          <div class="image-caption">
+            <span class="material-symbols-rounded">groups</span>
+            <div>
+              <b>Build something meaningful.</b
+              ><small>Belajar · Berkarya · Berdampak</small>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="about section" id="tentang">
+        <div class="section-label">01 / TENTANG KAMI</div>
+        <div class="section-content">
+          <h2>Organisasi yang memberi ruang untuk <em>bertumbuh.</em></h2>
+          <p>
+            HIMA Connect merupakan organisasi mahasiswa yang menjadi wadah
+            pengembangan potensi akademik, kreativitas, kepemimpinan, dan
+            kolaborasi. Kami percaya pengalaman terbaik dibangun melalui proses
+            belajar dan kontribusi nyata.
+          </p>
+          <div class="values">
+            <article>
+              <span class="material-symbols-rounded">lightbulb</span>
+              <h3>Eksplorasi ide</h3>
+              <p>Mendorong rasa ingin tahu dan gagasan baru.</p>
+            </article>
+            <article>
+              <span class="material-symbols-rounded">handshake</span>
+              <h3>Kolaborasi</h3>
+              <p>Membangun lingkungan yang terbuka dan suportif.</p>
+            </article>
+            <article>
+              <span class="material-symbols-rounded">rocket_launch</span>
+              <h3>Aksi nyata</h3>
+              <p>Mengubah rencana menjadi kegiatan berdampak.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="activities section" id="kegiatan">
+        <div class="section-label">02 / KEGIATAN</div>
+        <div class="section-content">
+          <div class="activity-heading">
+            <div>
+              <p class="eyebrow">LEARN BY DOING</p>
+              <h2>Ruang untuk <em>beraksi.</em></h2>
+            </div>
+            <p>
+              Beberapa kegiatan yang menjadi bagian dari perjalanan anggota.
+            </p>
+          </div>
+          <div class="activity-grid">
+            <article class="activity-card">
+              <img
+                src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=85"
+                alt="Diskusi kelompok"
+              />
+              <div>
+                <span>WORKSHOP</span>
+                <h3>Skill Lab</h3>
+                <p>Belajar keterampilan praktis bersama mentor dan rekan.</p>
+              </div>
+            </article>
+            <article class="activity-card">
+              <img
+                src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=85"
+                alt="Kegiatan komunitas"
+              />
+              <div>
+                <span>COMMUNITY</span>
+                <h3>Connect Day</h3>
+                <p>Membangun relasi dan kolaborasi lintas minat.</p>
+              </div>
+            </article>
+            <article class="activity-card">
+              <img
+                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=85"
+                alt="Presentasi proyek"
+              />
+              <div>
+                <span>PROJECT</span>
+                <h3>Impact Project</h3>
+                <p>Mewujudkan gagasan menjadi karya yang bermanfaat.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="join section" id="daftar">
+        <div class="section-label">03 / PENDAFTARAN</div>
+        <div class="section-content join-layout">
+          <div class="join-copy">
+            <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+            <h2>Siap jadi bagian dari <em>cerita kami?</em></h2>
+            <p>
+              Isi formulir berikut dengan data yang benar. Panitia dapat
+              menghubungi kamu melalui alamat email yang dicantumkan.
+            </p>
+            <div class="join-note">
+              <span class="material-symbols-rounded">verified_user</span
+              ><span
+                >Data digunakan untuk keperluan administrasi pendaftaran
+                anggota.</span
+              >
+            </div>
+          </div>
+          <form id="registrationForm" class="form-card" novalidate>
+            <div class="form-top">
+              <span>FORMULIR ANGGOTA BARU</span
+              ><span class="required-note">* Wajib diisi</span>
+            </div>
+            <div class="field">
+              <label for="nama">Nama lengkap *</label
+              ><input
+                id="nama"
+                name="nama"
+                type="text"
+                placeholder="Nama sesuai identitas"
+                required
+                minlength="3"
+              />
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="nim">NIM *</label
+                ><input
+                  id="nim"
+                  name="nim"
+                  type="text"
+                  placeholder="Nomor induk mahasiswa"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="email">Email aktif *</label
+                ><input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="nama@email.com"
+                  required
+                />
+              </div>
+            </div>
+            <div class="field">
+              <label for="prodi">Program studi *</label
+              ><select id="prodi" name="prodi" required>
+                <option value="">Pilih program studi</option>
+                <option>Sistem Informasi</option>
+                <option>Teknik Informatika</option>
+                <option>Manajemen</option>
+                <option>Akuntansi</option>
+                <option>Lainnya</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="alasan">Alasan bergabung *</label
+              ><textarea
+                id="alasan"
+                name="alasan"
+                rows="4"
+                placeholder="Ceritakan hal yang ingin kamu pelajari atau kontribusikan..."
+                required
+                minlength="10"
+              ></textarea
+              ><small class="counter" id="reasonCounter">0/500 karakter</small>
+            </div>
+            <p id="formMessage" class="form-message" role="alert"></p>
+            <button class="btn primary submit" type="submit">
+              Kirim pendaftaran <span>↗</span>
+            </button>
+            <p class="form-foot">
+              Dengan mengirim formulir, kamu menyatakan bahwa data yang diisi
+              benar.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="#home">HIMA<span>CONNECT</span></a>
+      <p>Ruang tumbuh, ruang berkontribusi.</p>
+      <small>© 2026 HIMA Connect</small>
+    </footer>
+    <div class="success-modal" id="successModal" hidden>
+      <div class="modal-card">
+        <div class="success-icon">
+          <span class="material-symbols-rounded">check</span>
+        </div>
+        <p class="eyebrow">FORMULIR TERKIRIM</p>
+        <h2>Pendaftaran berhasil!</h2>
+        <p id="successText">Terima kasih telah mendaftar.</p>
+        <button id="closeModal" class="btn primary">Kembali ke halaman</button>
+      </div>
+    </div>
+  </body>
+</html>
